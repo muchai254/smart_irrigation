@@ -1,0 +1,14 @@
+# Arduino build output
+build/
+*.hex
+*.elf
+*.bin
+
+# Local secrets/config (e.g. Firebase URL or auth keys)
+*.local.*
+secrets.h
+
+# Editor/OS
+.vscode/
+.DS_Store
+Thumbs.db
